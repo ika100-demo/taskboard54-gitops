@@ -1,7 +1,7 @@
 ---
 spec_id: 001-persistent-tasks-in-postgres-and-task
 title: Persistent tasks in Postgres and task list in the web UI
-status: approved
+status: done
 priority: P1
 shape: system
 ---
@@ -69,3 +69,5 @@ As a task board user, I want to create a task with a title and an optional due d
 - 2026-12-27 created
 - 2026-12-27 priority P1 proposed: P1: normal bug or feature
 - 2026-12-27 approved
+- 2026-12-27 building
+- 2026-12-27 done
